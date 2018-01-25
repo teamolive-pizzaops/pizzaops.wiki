@@ -1,19 +1,19 @@
 # Pizzaops table (ERD 대체)
 
 ## TABLE_LEAF
-| LEAF_ID | BRANCH_ID | LEAF_NAME | DESCRIPTION | LEAF_POSITION | ITEM_STATUS_CODE | GOAL_DATE |
-| :------ | :-------: | --------: | :---------- | :-----------: | :--------------: | :-------: |
-| L001 | B002 | 버섯 재배 | 독버섯이되라 | 1 | C | 2017-01-01 |
+| LEAF_ID | BRANCH_ID | LEAF_NAME | DESCRIPTION | LEAF_POSITION | ITEM_STATUS_CODE | GOAL_DATE | FIRST_CREATE_DATETIME | FIRST_CREATE_USER_ID | LAST_MOD_DATETIME | LAST_MOD_USER_ID |
+| :------ | :-------: | --------: | :---------- | :-----------: | :--------------: | :-------: | :-------------------- | :------------------- | :---------------- | :--------------- |
+| L001 | B002 | 버섯 재배 | 독버섯이되라 | 1 | C | 2017-01-01 | 2017-01-01 | U0001 | 2017-01-01 | U0001 |
 
 ## TABLE_BRANCH
-| BRANCH_ID | TREE_ID | BRANCH_NAME | DESCRIPTION | ITEM_STATUS_CODE | GOAL_DATE |
-| :-------- | :-----: | ----------: | :---------- | :--------------: | :-------: |
-| B001 | T001 | 아군 영입 | 요리사 필요 | C | 2017-01-01 |
+| BRANCH_ID | TREE_ID | BRANCH_NAME | DESCRIPTION | ITEM_STATUS_CODE | GOAL_DATE | GOAL_DATE | FIRST_CREATE_DATETIME | FIRST_CREATE_USER_ID | LAST_MOD_DATETIME | LAST_MOD_USER_ID |
+| :-------- | :-----: | ----------: | :---------- | :--------------: | :-------: | :-------: | :-------------------- | :------------------- | :---------------- | :--------------- |
+| B001 | T001 | 아군 영입 | 요리사 필요 | C | 2017-01-01 | 2017-01-01 | U0001 | 2017-01-01 | U0001 |
 
 ## TABLE_TREE
-| TREE_ID | USER_ID | TREE_NAME | DESCRIPTION | ITEM_STATUS_CODE |
-| :------ | :-----: | --------: | :---------- | :--------------: |
-| T001 | U001 | 우주정복 | 동료와함께 | C  |
+| TREE_ID | USER_ID | TREE_NAME | DESCRIPTION | ITEM_STATUS_CODE | GOAL_DATE | FIRST_CREATE_DATETIME | FIRST_CREATE_USER_ID | LAST_MOD_DATETIME | LAST_MOD_USER_ID |
+| :------ | :-----: | --------: | :---------- | :--------------: | :-------: | :-------------------- | :------------------- | :---------------- | :--------------- |
+| T001 | U001 | 우주정복 | 동료와함께 | C | 2017-01-01 | U0001 | 2017-01-01 | U0001 |
 
 
 ## COM_CLASS_CODE
