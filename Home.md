@@ -3,17 +3,17 @@
 ## TABLE_LEAF
 | LEAF_ID | BRANCH_ID | LEAF_NAME | DESCRIPTION | LEAF_POSITION | ITEM_STATUS_CODE | GOAL_DATE |
 | :------ | :-------: | --------: | :---------- | :-----------: | :--------------: | :-------: |
-| L001    | B002      | 버섯 재배  | 독버섯이되라 | 1             | C                | 2017-01-01 |
+| L001 | B002 | 버섯 재배 | 독버섯이되라 | 1 | C | 2017-01-01 |
 
 ## TABLE_BRANCH
 | BRANCH_ID | TREE_ID | BRANCH_NAME | DESCRIPTION | ITEM_STATUS_CODE | GOAL_DATE |
 | :-------- | :-----: | ----------: | :---------- | :--------------: | :-------: |
-| B001      | T001    | 아군 영입    | 요리사 필요  | C                | 2017-01-01 |
+| B001 | T001 | 아군 영입 | 요리사 필요 | C | 2017-01-01 |
 
 ## TABLE_TREE
 | TREE_ID | USER_ID | TREE_NAME | DESCRIPTION | ITEM_STATUS_CODE |
 | :------ | :-----: | --------: | :---------- | :--------------: |
-| B001      | T001    | 아군 영입    | 요리사 필요  | C            |
+| T001 | U001 | 우주정복 | 동료와함께 | C  |
 
 
 ## COM_CLASS_CODE
