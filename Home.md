@@ -17,6 +17,12 @@
 
 
 ## COM_CLASS_CODE
-
+| CLASS_CODE_NAME | DELETE_YN |
+| :-------------: | :-------: |
+| ITEM_STATUS_CODE | Y |
+| USER_CLASS_CODE | Y |
+| USER_STATUS_CODE | Y |
 
 ## COM_CODE
+
+
