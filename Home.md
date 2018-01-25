@@ -24,5 +24,10 @@
 | USER_STATUS_CODE | Y |
 
 ## COM_CODE
-
+| CLASS_CODE_NAME | CODE_ID | CODE_NAME | ORDER | DELETE_YN |
+| :-------------: | :-----: | :-------: | :---: | :-------: |
+| ITEM_STATUS_CODE | C | Current | 1 | Y |
+| ITEM_STATUS_CODE | S | Success | 2 | Y |
+| USER_CLASS_CODE | N | Normal | 1 | Y |
+| USER_CLASS_CODE | S | Stop | 2 | Y |
 
