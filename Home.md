@@ -22,11 +22,11 @@
 
 
 ## COM_CLASS_CODE
-| CLASS_CODE_NAME | DELETE_YN |
-| :-------------: | :-------: |
-| ITEM_STATUS_CODE | Y |
-| USER_CLASS_CODE | Y |
-| USER_STATUS_CODE | Y |
+| CLASS_CODE_NAME | DESCRIPTION | DELETE_YN |
+| :-------------: | :-------: | :-------: |
+| ITEM_STATUS_CODE | aaa | Y |
+| USER_CLASS_CODE | bbb | Y |
+| USER_STATUS_CODE | bbb | Y |
 
 ## COM_CODE
 | CLASS_CODE_NAME | CODE_ID | CODE_NAME | ORDER | DELETE_YN |
