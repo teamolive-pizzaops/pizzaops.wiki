@@ -29,12 +29,12 @@
 | USER_STATUS_CODE | bbb | Y |
 
 ## COM_CODE
-| CLASS_CODE_NAME | CODE_ID | CODE_NAME | ORDER | DELETE_YN |
-| :-------------: | :-----: | :-------: | :---: | :-------: |
-| ITEM_STATUS_CODE | C | Current | 1 | Y |
-| ITEM_STATUS_CODE | S | Success | 2 | Y |
-| ITEM_STATUS_CODE | R | Remove | 3 | Y |
-| ITEM_STATUS_CODE | T | Todo | 4 | Y |
-| USER_CLASS_CODE | N | Normal | 1 | Y |
-| USER_CLASS_CODE | S | Stop | 2 | Y |
+| CLASS_CODE_NAME | CODE_ID | CODE_NAME | DESCRIPTION | ORDER | DELETE_YN |
+| :-------------: | :-----: | :-------: | :---: | :---: | :-------: |
+| ITEM_STATUS_CODE | C | Current | aaaa | 1 | Y |
+| ITEM_STATUS_CODE | S | Success | bbbb | 2 | Y |
+| ITEM_STATUS_CODE | R | Remove | cccc | 3 | Y |
+| ITEM_STATUS_CODE | T | Todo | dddd | 4 | Y |
+| USER_CLASS_CODE | N | Normal | eeee | 1 | Y |
+| USER_CLASS_CODE | S | Stop | ffff | 2 | Y |
 
